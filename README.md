@@ -1,32 +1,14 @@
-Hi, I'm Akshat
+# Akshat Maindola
 
- BCA Student | Java Developer | Learning DSA & Backend
- Passionate about building real-world projects
+BCA student (2024–2027) focused on Java backend development. I build REST APIs with Spring Boot and MySQL, and I’m looking for Java or backend internship opportunities.
 
+**Tools:** Java · Spring Boot · Spring Data JPA · MySQL · Maven · Git
 
- About Me
+## Projects
 
-*  Currently learning: Java, Spring Boot, Data Structures
-*  Interested in: Backend Development & System Design
-*  Goal: Become a Software Engineer
+| Project | What I built | Try it |
+| --- | --- | --- |
+| [Task Manager](https://github.com/AkshatMaindola/Task-Manager) | A Spring Boot API and React interface for creating, editing, and completing tasks with due dates. | [Run the backend](https://github.com/AkshatMaindola/Task-Manager#run-the-backend) |
+| [eStore Backend](https://github.com/AkshatMaindola/eStore) | A product catalog API with MySQL persistence, image uploads, and case-insensitive search. | [Try the product API](https://github.com/AkshatMaindola/eStore#try-the-api) |
 
-
- Tech Stack
-
-*  Languages: Java, C, C++
-*  Web: HTML, CSS
-*  Database: MySQL
-*  Tools: Git, GitHub, VS Code
-
-
-
-📌 Projects
-
-* 🔹 E-Commerce Backend (Spring Boot + JPA + Spring MVC)
-* 🔹 Task Tracker ((Spring Boot + JPA + Spring MVC)
-
-
-Connect With Me
-
-* LinkedIn: www.linkedin.com/in/akshat-maindola
-* GitHub: https://github.com/AkshatMaindola
+[LinkedIn](https://www.linkedin.com/in/akshat-maindola)
