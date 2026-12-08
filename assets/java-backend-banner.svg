@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="216" viewBox="0 0 1000 216" role="img" aria-labelledby="title desc">
+  <title id="title">Java backend development</title>
+  <desc id="desc">Java, Spring Boot, and SQL, with a diagram showing a request passing through an API into a database.</desc>
+  <defs>
+    <linearGradient id="surface" x1="0" x2="1" y1="0" y2="0" gradientUnits="objectBoundingBox">
+      <stop stop-color="#10182a"/>
+      <stop offset="1" stop-color="#172d40"/>
+    </linearGradient>
+    <pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="1" fill="#91b3c7" opacity=".18"/>
+    </pattern>
+    <clipPath id="frame"><rect width="1000" height="216" rx="20"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1000" height="216" fill="url(#surface)"/>
+    <rect x="603" width="397" height="216" fill="url(#grid)"/>
+    <path d="M0 0h1000v4H0z" fill="#67e8c5"/>
+    <text x="50" y="59" fill="#9debd4" font-family="ui-monospace, Consolas, monospace" font-size="17" font-weight="700" letter-spacing="3">JAVA · SPRING BOOT · SQL</text>
+    <text x="48" y="122" fill="#f1f6ff" font-family="Arial, sans-serif" font-size="55" font-weight="700" letter-spacing="-1.8">Backend Development</text>
+    <text x="51" y="166" fill="#b7c7df" font-family="Arial, sans-serif" font-size="22">REST APIs backed by relational databases</text>
+    <g stroke="#76e7c6" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M693 107h47m-7-6 7 6-7 6m90-6h47m-7-6 7 6-7 6"/>
+      <rect x="632" y="80" width="61" height="54" rx="9" fill="#193649"/>
+      <rect x="748" y="80" width="76" height="54" rx="9" fill="#193649"/>
+      <rect x="876" y="80" width="69" height="54" rx="9" fill="#193649"/>
+      <path d="M657 98l-8 9 8 9m10-18 8 9-8 9m103 1h30m-30-10h30m-30-10h30"/>
+      <ellipse cx="910" cy="97" rx="13" ry="5"/>
+      <path d="M897 98v18c0 7 26 7 26 0V98m-26 8c0 7 26 7 26 0"/>
+    </g>
+    <g text-anchor="middle" fill="#b7c7df" font-family="ui-monospace, Consolas, monospace" font-size="14">
+      <text x="662" y="157">REQUEST</text>
+      <text x="786" y="157">API</text>
+      <text x="910" y="157">DATABASE</text>
+    </g>
+  </g>
+</svg>
